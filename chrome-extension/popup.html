@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Tasks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="bg-orb bg-orb-a"></div>
+    <div class="bg-orb bg-orb-b"></div>
+    <div class="shell">
+      <main class="app" aria-label="Todo app popup">
+        <header class="header">
+          <div class="meta-row">
+            <span class="meta-pill">Focus Mode</span>
+            <span id="task-count" class="task-count">0 tasks</span>
+          </div>
+          <h1 class="title">Focus</h1>
+          <p class="subtitle">One thing at a time. Add what matters now.</p>
+        </header>
+
+        <form id="task-form" class="input-wrap" autocomplete="off">
+          <input
+            id="task-input"
+            class="task-input"
+            type="text"
+            maxlength="120"
+            placeholder="Add a new task..."
+            aria-label="Task text"
+            required
+          />
+          <button id="add-btn" class="add-btn" type="submit">
+            <span class="add-btn-label">Add</span>
+          </button>
+        </form>
+
+        <section class="tasks-section" aria-live="polite">
+          <ul id="task-list" class="task-list"></ul>
+          <div id="empty-state" class="empty-state">No tasks yet <span>✨</span></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="popup.js" defer></script>
+  </body>
+</html>

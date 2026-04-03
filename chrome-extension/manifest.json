@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Tasks",
+  "description": "A premium, minimal todo popup for focused work.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Today's Goals",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"]
+}
